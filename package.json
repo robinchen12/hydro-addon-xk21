@@ -1,0 +1,7 @@
+{
+  "name": "xk21",
+  "version": "0.1.2",
+  "description": "小信21天打卡：单文件闯关页挂到站内，进度按登录账号存库（GET /xk21，POST /xk21/api/progress）",
+  "main": "index.ts",
+  "keywords": ["hydrooj", "addon", "xk", "challenge", "21days"]
+}
